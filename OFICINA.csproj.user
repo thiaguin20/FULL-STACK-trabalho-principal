@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <ApplicationDefinition Update="App.xaml">
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="Agendado.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="AgendarServico.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Cadastro.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="HistoricoW.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Precos.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="TelaPrincipal.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Agendado.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="AgendarServico.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Cadastro.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="HistoricoW.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="LoginWindow.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Precos.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="TelaPrincipal.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+</Project>
